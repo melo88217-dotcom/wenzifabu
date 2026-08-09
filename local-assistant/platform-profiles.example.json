@@ -1,0 +1,14 @@
+{
+  "toutiao": {
+    "titleSelectors": ["input[placeholder*='标题']", "textarea[placeholder*='标题']"],
+    "contentSelectors": ["[contenteditable='true']"],
+    "imageInputSelectors": ["input[type='file'][accept*='image']"],
+    "coverImageInputSelectors": ["input[type='file'][accept*='image']"]
+  },
+  "wechat": {
+    "titleSelectors": ["input[placeholder*='标题']"],
+    "contentSelectors": ["[contenteditable='true']"],
+    "imageInputSelectors": ["input[type='file'][accept*='image']"],
+    "coverImageInputSelectors": ["input[type='file'][accept*='image']"]
+  }
+}

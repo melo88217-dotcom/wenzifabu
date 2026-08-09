@@ -1,0 +1,38 @@
+{
+  "name": "zhuwen-matrix",
+  "version": "0.1.0",
+  "private": true,
+  "description": "家装行业矩阵图文发布平台",
+  "scripts": {
+    "dev": "next dev",
+    "dev:safe": "node scripts/dev-safe.cjs",
+    "launch": "node scripts/launch-all.cjs",
+    "assistant:start": "node local-assistant/runner.cjs",
+    "assistant:install-browser": "playwright install chromium",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "lucide-react": "1.26.0",
+    "next": "16.2.11",
+    "playwright": "^1.58.2",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "sanitize-html": "2.17.6",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.1.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@types/sanitize-html": "2.16.1",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "16.2.11",
+    "typescript": "5.9.3",
+    "vitest": "4.1.10"
+  }
+}

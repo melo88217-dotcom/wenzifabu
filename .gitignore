@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# local runtime data and uploads
+.data/
+storage/
+uploads/
+
+# secrets and local configuration
+.env
+.env.development
+.env.local
+.env.*.local
+!.env.example
+.project-ports.lock
+
+# logs, caches and test artifacts
+*.log
+coverage/
+.eslintcache
+*.tsbuildinfo
+output/
+
+# browser sessions and sensitive automation artifacts
+profiles/
+playwright/.auth/
+.playwright-cli/
+test-results/
+screenshots/private/
+
+# operating system and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
