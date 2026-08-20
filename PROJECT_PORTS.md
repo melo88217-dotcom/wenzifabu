@@ -14,8 +14,8 @@ This file is managed by Local Project Launcher.
 
 ## Local Paths
 
-- Media root: D:/DevMedia/wenzifabu
-- Obsidian test vault: D:/DevObsidian/wenzifabu-test-vault
+- Media root: C:/codex/codex/wenzifabu/.data/media
+- Obsidian test vault: C:/codex/codex/wenzifabu/.data/obsidian-vault
 
 ## Commands
 

@@ -27,7 +27,7 @@
 平台后台会更新，首次接入每个平台都应使用公司测试账号验证。助手内置了标题、富文本编辑器与图片上传控件的通用选择器；若页面结构不同，请复制 `local-assistant/platform-profiles.example.json` 到本机不提交的位置，按实际页面调整选择器，并在 `.env.local` 中设置：
 
 ```env
-ASSISTANT_ADAPTER_CONFIG=D:/DevMedia/wenzifabu/platform-adapters.json
+ASSISTANT_ADAPTER_CONFIG=C:/codex/codex/wenzifabu/.data/platform-adapters.json
 ```
 
 选择器找不到时，助手会保留浏览器现场和截图，并把任务标记为失败；不会猜测点击按钮，更不会尝试发布。
